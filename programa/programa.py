@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 
-ARQUIVO_AFAZERES = Path(__file__).with_name("afazeres.json")
+ARQUIVO_AFAZERES = Path(__file__).parent / "DADOS" / "afazeres.json"
 
 
 def carregar_afazeres():
